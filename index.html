@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lumbung Stroberi Pandanrejo</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* GLOBAL */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #fff4f6;
+      color: #333;
+      overflow-x: hidden;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* HEADER HERO */
+    header.hero {
+      height: 70vh;
+      background: url('https://pixabay.com/get/g2c32f4670d0c47fdbaa40fcac8e1a8e28c9dc64d853cc5558f25a23e8fc61febda93b9b2c591a47ad6f1ab9d127cc49d_1280.jpg') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      animation: fadeInHero 1.4s ease;
+    }
+    header.hero h1 {
+      font-size: 48px;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+    header.hero p {
+      font-size: 18px;
+      color: white;
+      margin-top: 10px;
+    }
+    header.hero .btn-primary {
+      margin-top: 25px;
+      background: #ff4d6d;
+      padding: 12px 30px;
+      border-radius: 25px;
+      color: white;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+    header.hero .btn-primary:hover {
+      background: #e63950;
+    }
+
+    /* SECTION */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 30px;
+      text-align: center;
+      margin-bottom: 18px;
+      color: #d62828;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s forwards;
+    }
+    section p {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-top: 12px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s forwards;
+      animation-delay: 0.2s;
+    }
+
+    /* INFO KARTU */
+    .info-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 22px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s forwards;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    .card-icon {
+      font-size: 40px;
+      margin-bottom: 12px;
+      color: #ff4d6d;
+    }
+    .card h3 {
+      font-size: 20px;
+      color: #d62828;
+      margin-bottom: 8px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 14px;
+      background: #f8f5f7;
+      color: #666;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeInHero {
+      0% { opacity: 0; transform: scale(0.9);}
+      100% { opacity: 1; transform: scale(1);}
+    }
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0);}
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>🍓 Lumbung Stroberi Pandanrejo</h1>
+    <p>Wisata Petik Stroberi & Edukasi Pertanian di Kota Batu</p>
+    <a href="#info" class="btn-primary">Yuk Kenal Lebih!</a>
+  </header>
+
+  <!-- TENTANG -->
+  <section id="info">
+    <h2>Tentang Destinasi Ini</h2>
+    <p>
+      Lumbung Stroberi adalah destinasi wisata alam yang menyajikan pengalaman
+      petik stroberi langsung dari kebunnya. Suasana alam yang sejuk & hijau
+      cocok banget buat liburan keluarga, foto-foto, dan belajar budidaya stroberi.
+    </p>
+    <p>
+      Aktivitasnya tidak cuma petik buah, tapi juga mengenal proses dari
+      tanaman hingga panen. Cocok kalau kamu ingin pengalaman berbeda dari
+      tempat lain.
+    </p>
+
+    <div class="info-cards">
+      <div class="card" style="animation-delay: 0.3s;">
+        <div class="card-icon">⏰</div>
+        <h3>Jam Operasional</h3>
+        <p>Setiap hari 09.00 – 17.00 WIB</p>
+      </div>
+
+      <div class="card" style="animation-delay: 0.5s;">
+        <div class="card-icon">🎟️</div>
+        <h3>Harga Tiket</h3>
+        <p>Mulai dari Rp 25.000 / orang</p>
+      </div>
+
+      <div class="card" style="animation-delay: 0.7s;">
+        <div class="card-icon">📍</div>
+        <h3>Lokasi</h3>
+        <p>Desa Pandanrejo, Kota Batu, Jawa Timur</p>
+      </div>
+
+      <div class="card" style="animation-delay: 0.9s;">
+        <div class="card-icon">📱</div>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/623413073304">+62 341 307 3304</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Lumbung Stroberi Pandanrejo • Website Informasi Wisata
+  </footer>
+
+</body>
+</html>
